@@ -1,0 +1,12 @@
+{
+  "treasure": 7,
+  "food": 3,
+  "potion": 1,
+  "scroll": 1,
+  "weapon": 1,
+  "ghost": 2,
+  "snake": 2,
+  "zombie": 4,
+  "ogre": 4,
+  "vampire": 3
+}
